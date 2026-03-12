@@ -1,0 +1,1 @@
+# Polinomio-de-Taylor-y-sistema-de-ecuaciones
